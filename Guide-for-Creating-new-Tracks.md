@@ -1,3 +1,4 @@
+<pre>
 To create a new playable track in the game you will need to create the following GameObjects:
 
 GameContext.cs 
@@ -82,3 +83,4 @@ Important Guidelines for creating the track in blender:
 		i) Use blender ruler to calculate width of track at a spot where it hasn't been scaled (with Alt+s)
 		ii) Multiply this by the amount the track has been scaled in x/y/z
 	
+</pre>
