@@ -1,4 +1,5 @@
 <pre>
+TODO:UPDATE!!!
 To create a new playable track in the game you will need to create the following GameObjects:
 
 GameContext.cs 
@@ -39,7 +40,8 @@ Track.cs (name "Track")
 	BaseWidth 
 		Description on how to get this number in below section. Never use 0!
 	StartingPoint (Vector3)
-		Used when generating TrackPoint instances to tell where the start of the track is
+		Used when generating TrackPoint instances to tell where the start of the track is.
+                WARNING: Always put the finishLine Prefab BEFORE the highest numbered checkpoint. They count downward from there.
 		
 	Track (mesh filter)
 
