@@ -1,5 +1,5 @@
+TODO:still needs more updating
 <pre>
-TODO:UPDATE!!!
 To create a new playable track in the game you will need to create the following GameObjects:
 
 GameContext.cs 
@@ -8,7 +8,13 @@ GameContext.cs
 	StartingSequence.cs
 	PlayerRacer.cs 	(player character)
 	Track.cs		(main track script)
-		
+
+PlacementManager.cs
+-Needed to keep track of each players' last checkpoint and who is in which place	
+	
+CheckPointGenerator.cs
+-Will run on game start and automatically mark every 20th(configurable) trackpoint as a checkpoint from the 1st one. On branching tracks for a given branch you will have to add the first checkpoint when the branching part is over to the nextValidCheckPoints array of the first checkPoint before the branching part.
+
 Canvas
 -Houses all of the UI components (found in GameObjects/Common)
 	StartingSequence.cs
@@ -33,7 +39,6 @@ EventSystem
 Track.cs (name "Track")
 -Parent track gameobject (make sure the scale is 1,1,1 !)
 	params:
-	CheckPoint.cs 	(starting checkpoint of track)
 	TrackPoint.cs	(empty script object used to be copied many times)
 	TrackName (string)
 		MUST match a location Assets/Prefabs/Tracks/<TrackName>/TrackData.xml
@@ -56,14 +61,12 @@ Track.cs (name "Track")
 
 PlayerRacer.cs	tag:player
 -LOTS of params to tweak if desired
--Add rigin body and box collider as trigger
+-Add rigid body and box collider as trigger
 
 	Ship (name "Ship") (Mesh renderer of ship)
 	
 	Camera (for main character) tag:MainCamera
 	-put at position 0,10,-20 relative to PlayerRacer
-	
-checkpoint.cs tag:CheckPoint	Layer:triggers
 
 boostpanel.cs tag:BoostPanel
 	
